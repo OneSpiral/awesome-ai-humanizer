@@ -31,6 +31,9 @@ on pricing, limits, privacy and detector-evasion claims.
 - **Smodin AI Humanizer** – free tier with credits; paid tiers for more.
   https://smodin.io
 - **BypassGPT** – free tier with daily limits; paid plans. https://bypassgpt.ai
+- **EndSchool** – AI humanizer and detector with proof on every result: real
+  detector verdicts, saved screenshots, and meaning-change notes. Generous
+  free tier with document processing. https://endschool.today
 - **AISEO Humanize** – free tier with daily usage; paid plans.
   https://aiseo.ai
 - **Paraphrasely** – paraphrase-first humanizer; free tier, paid upgrades.
